@@ -1,6 +1,6 @@
 {
-  "code": 3,
-  "name": "1.2",
-  "neu": "Große und kleine Kästen getrennt, Preisalarm, Updates per Knopfdruck.",
-  "sha256": "eea2e74e26e4daf4ec67d669ff9e4768798aa962782161b7c308f87341e493c6"
+  "code": 4,
+  "name": "1.3",
+  "neu": "Dein Standort: Postleitzahl und Ortsteil eingeben, dann stehen die Läden in deiner Nähe oben.",
+  "sha256": "98d86e3abd715399ed7609b12d6fa51b432a9ecd84cb69b71d744e1898d01b39"
 }
